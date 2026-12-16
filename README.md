@@ -6,13 +6,15 @@ J'ai débuté ma carrière comme infirmière. J'ai ensuite coordonné des projet
 
 ## Mes travaux de recherche
 
-À quel âge les inégalités sociales de surpoids apparaissent-elles chez l'enfant ? Quels facteurs, dès la grossesse, pourraient contribuer à les expliquer ? Ces questions ont guidé [ma thèse en épidémiologie](https://theses.hal.science/tel-05585035/), soutenue en 2025 à l'Université Paris Cité.
+J'ai soutenu en 2025 à l'Université Paris Cité ma thèse d'épidémiologie intitulée [Inégalités sociales de surpoids chez l'enfant : identification des leviers d'action au sein des populations les plus vulnérables](https://theses.hal.science/tel-05585035/).
 
-| Projet | Mon travail | Publication |
+Ce travail avait pour objectif d'évaluer le risque de surpoids chez les jeunes enfants, selon la position socio-économique (PSE) et le statut migratoire des parents, d'examiner dans quelle mesure les modes de vie parentaux pendant la grossesse expliquaient ces associations et de réfléchir à la manière d'intervenir auprès des familles les plus à risque afin de mettre en œuvre des stratégies de prévention efficaces.
+
+| Travaux de thèse | Scripts d'analyse | Publication |
 | --- | --- | --- |
-| Inégalités sociales de surpoids dans la cohorte française ELFE | À partir de régressions logistiques, j'ai étudié les liens entre le surpoids à 3 ans et demi, les caractéristiques sociales et migratoires de la mère et les revenus du foyer. | [Scientific Reports](https://doi.org/10.1038/s41598-023-48431-8) · [Correction](https://doi.org/10.1038/s41598-024-53416-2) |
-| Modes de vie des parents pendant la grossesse | J'ai utilisé des modèles de médiation pour étudier le rôle des comportements et de la corpulence des parents. J'ai également travaillé à Rotterdam sur la réplication de ces analyses dans la cohorte Generation R. | [Pediatric Obesity](https://doi.org/10.1111/ijpo.70047) |
-| Prédiction du surpoids de l'enfant à la naissance | J'ai évalué dans ELFE la capacité d'un score à repérer, dès la naissance, les enfants à risque de surpoids. Ce travail collectif s'appuie sur les cohortes EDEN et ELFE. | [Archives de Pédiatrie](https://doi.org/10.1016/j.arcped.2026.105660) |
+| Inégalités sociales du surpoids chez les enfants, dans la cohorte de naissance ELFE | [R et SAS](https://github.com/camillelegal/elfe-inegalites-surpoids) | [Scientific Reports](https://doi.org/10.1038/s41598-023-48431-8) · [Correction](https://doi.org/10.1038/s41598-024-53416-2) |
+| Effets médiateurs des modes de vie parentaux sur la construction du gradient social de surpoids chez l'enfant | [ELFE et Generation R](https://github.com/camillelegal/mediation-elfe-generation-r) | [Pediatric Obesity](https://doi.org/10.1111/ijpo.70047) |
+| Construction et validation d'un score de repérage précoce des nouveau-nés à risque de développer un surpoids ou une obésité durant l'enfance | [Application dans ELFE](https://github.com/camillelegal/elfe-score-predictif) | [Archives de Pédiatrie](https://doi.org/10.1016/j.arcped.2026.105660) |
 
 Sous **R**, je prépare les données de suivi, je traite les valeurs manquantes par imputation multiple et je réalise mes graphiques avec **ggplot2**. J'utilise **R Markdown** pour réunir dans un même document le code, les choix d'analyse et les résultats.
 
