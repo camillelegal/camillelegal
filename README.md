@@ -1,5 +1,8 @@
 # Camille Le Gal
 
+[ORCID](https://orcid.org/0009-0009-5135-2392) · [Google Scholar](https://scholar.google.com/citations?user=cvl3RYYAAAAJ&hl=en) · [Publications et communications](https://camillelegal.fr/contribution-scientifique) · [Thèse sur HAL](https://theses.hal.science/tel-05585035/) · [theses.fr](https://theses.fr/2025UNIP5023)<br>
+[Site personnel](https://camillelegal.fr/) · [Parcours](https://camillelegal.fr/curriculum) · [LinkedIn](https://www.linkedin.com/in/camille-le-gal/) · [Womb](https://wombapp.fr/) · [English](https://camillelegal.fr/en/)
+
 Docteure en épidémiologie, j'ai mené mes travaux de recherche à l'Université Paris Cité, à l'Inserm et à l'Université Erasmus de Rotterdam. Pendant cinq ans, j'ai travaillé sur de grandes cohortes nationales et internationales, principalement avec **R**.
 
 J'ai débuté ma carrière comme infirmière. J'ai ensuite coordonné des projets de recherche et de surveillance en santé publique, notamment à l'Inserm, à Santé publique France et au sein de l'ONG médicale ALIMA.
@@ -21,5 +24,3 @@ Sous **R**, je prépare les données de suivi, je traite les valeurs manquantes 
 ## Ce que je construis aujourd'hui
 
 Je développe [Womb](https://camillelegal.fr/womb), une application iOS de suivi du sommeil des bébés. L'idée est née pendant mon dernier congé maternité. J'écris le code de l'application en **Dart** avec **Flutter**, y compris celui du moteur de prévision du sommeil.
-
-[Site personnel](https://camillelegal.fr/) · [Parcours](https://camillelegal.fr/curriculum) · [Publications et communications](https://camillelegal.fr/contribution-scientifique) · [LinkedIn](https://www.linkedin.com/in/camille-le-gal/) · [English](https://camillelegal.fr/en/)
